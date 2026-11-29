@@ -20,6 +20,8 @@ The project combines hands-on technical implementation with a structured securit
 
 The virtual network is divided into four separate segments to support network isolation, controlled communication and centralised security monitoring.
 
+![Sentinel Defence Network Architecture](diagrams/Sentinel_Defence_Network_Architecture.png)
+
 | Network Segment | Subnet | Gateway | Purpose |
 |---|---|---|---|
 | Corporate LAN | 192.168.10.0/24 | 192.168.10.1 | Internal user network |
