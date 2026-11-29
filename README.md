@@ -114,6 +114,15 @@ The assessment uses the following frameworks as references:
 
 The GRC register includes an asset register, risk assessment, framework mapping, remediation tracker and risk matrix.
 
+## Evidence
+
+The following folders contain screenshots documenting the project's firewall configuration, endpoint monitoring, security assessment, and vulnerability management activities.
+
+- [pfSense Firewall and Network Segmentation](evidence/pfSense/)
+- [Wazuh Endpoint and Firewall Monitoring](evidence/Wazuh/)
+- [Windows Security Configuration Assessment](evidence/Windows/)
+- [Vulnerability Management](evidence/vulnerability-management/)
+
 ## Security Testing & Results
 
 | Test Area | Testing Activity | Result |
