@@ -102,6 +102,7 @@ The assessment uses the following frameworks as references:
 - NIST SP 800-53 Revision 5
 ### GRC Assessment Register
 [Download the Sentinel Defence GRC Assessment Register](grc/Sentinel_Defence_GRC_Assessment_Register.xlsx)
+
 **Risk Register**
 
 | Risk ID | Risk Description |
